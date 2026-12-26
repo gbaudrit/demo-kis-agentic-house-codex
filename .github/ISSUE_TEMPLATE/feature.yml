@@ -91,7 +91,7 @@ body:
       label: Deployment impact
       description: What operational impact is currently expected?
       options:
-        - None
+        - No deployment impact
         - Configuration change
         - Data migration
         - Deployment topology change
