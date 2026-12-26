@@ -1,0 +1,35 @@
+{
+  "name": "House Puzzle",
+  "viewBox": "0 0 320 320",
+  "integrationRef": "refs/heads/integration/01-house",
+  "pieces": [
+    {
+      "id": "walls",
+      "name": "Walls",
+      "branch": "feature/walls",
+      "path": "src/pieces/walls.svg",
+      "layer": 0
+    },
+    {
+      "id": "roof",
+      "name": "Roof",
+      "branch": "feature/roof",
+      "path": "src/pieces/roof.svg",
+      "layer": 1
+    },
+    {
+      "id": "door",
+      "name": "Door",
+      "branch": "feature/door",
+      "path": "src/pieces/door.svg",
+      "layer": 2
+    },
+    {
+      "id": "window",
+      "name": "Window",
+      "branch": "feature/window",
+      "path": "src/pieces/window.svg",
+      "layer": 3
+    }
+  ]
+}
